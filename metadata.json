@@ -1,0 +1,6 @@
+{
+  "name": "Azure Drift",
+  "description": "A minimalist midnight-blue and electric-cyan endless runner with parallax twilight silhouettes, double-jump physics, glowing geometric obstacles, particle trails, and synthesized Web Audio sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
